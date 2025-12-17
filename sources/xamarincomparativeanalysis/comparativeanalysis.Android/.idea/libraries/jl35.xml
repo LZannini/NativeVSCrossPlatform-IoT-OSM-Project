@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="jl35">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/obj/Release/lp/78/jl/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/obj/Release/lp/78/jl/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

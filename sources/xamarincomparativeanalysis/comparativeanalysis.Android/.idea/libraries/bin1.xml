@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="bin1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/obj/Debug/android/bin/mono.android.jar!/" />
+      <root url="jar://$PROJECT_DIR$/obj/Debug/android/bin/classes.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
